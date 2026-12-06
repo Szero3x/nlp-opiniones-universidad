@@ -1,7 +1,0 @@
-# Análisis de Opiniones Estudiantiles (NLP)
-
-## Ejecución
-```bash
-pip install -r requirements.txt
-python -m spacy download es_core_news_sm
-python analisis_nlp.py
